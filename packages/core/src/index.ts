@@ -1,3 +1,4 @@
+export { scan } from "./scan.ts";
 export {
   CATEGORY_IDS,
   type CategoryId,
