@@ -1,0 +1,10 @@
+{
+  "extends": "../../../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["es2024", "dom", "dom.iterable"],
+    "jsx": "react-jsx",
+    // The contract takes its types from core, which is source for Node.
+    "types": ["node", "vite/client"]
+  },
+  "include": ["src"]
+}

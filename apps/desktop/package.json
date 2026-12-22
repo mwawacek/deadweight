@@ -1,17 +1,32 @@
 {
   "name": "@deadweight/desktop",
+  "productName": "Deadweight",
   "version": "0.0.0",
   "private": true,
   "license": "MIT",
   "type": "module",
+  "main": "./out/main/index.js",
   "scripts": {
-    "typecheck": "tsc -p tsconfig.json",
-    "test": "vitest run"
+    "typecheck": "tsc -p tsconfig.json && tsc -p src/renderer/tsconfig.json && tsc -p e2e/tsconfig.json",
+    "test": "vitest run",
+    "test:e2e": "install-electron && electron-vite build && playwright test",
+    "build": "electron-vite build",
+    "dev": "install-electron && electron-vite dev",
+    "demo": "install-electron && DEADWEIGHT_DEMO=1 electron-vite preview"
   },
   "dependencies": {
     "@deadweight/core": "0.0.0"
   },
   "devDependencies": {
-    "electron": "^45.8.2"
+    "@playwright/test": "^1.66.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "electron": "^45.8.2",
+    "electron-vite": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.5",
+    "zod": "^4.6.7"
   }
 }
