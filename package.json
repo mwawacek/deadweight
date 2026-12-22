@@ -1,7 +1,13 @@
 {
   "name": "deadweight",
+  "version": "1.0.0",
   "private": true,
   "license": "MIT",
+  "homepage": "https://github.com/mwawacek/deadweight",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mwawacek/deadweight.git"
+  },
   "type": "module",
   "engines": {
     "node": ">=24"
@@ -16,6 +22,9 @@
     "test": "npm run test --workspaces --if-present",
     "test:e2e": "npm run test:e2e --workspace apps/desktop",
     "build": "npm run build --workspaces --if-present",
+    "screenshots": "npm run screenshots --workspace apps/desktop",
+    "licenses": "npm run licenses --workspace apps/desktop",
+    "dist": "npm run dist --workspace apps/desktop",
     "dev": "npm run dev --workspace apps/desktop",
     "demo": "npm run demo --workspace apps/desktop"
   },

@@ -1,0 +1,4 @@
+NSAppleEventsUsageDescription = "Deadweight asks Finder to empty the Trash when you tell it to.";
+NSDesktopFolderUsageDescription = "Deadweight looks through your Desktop folder for large files and unused project folders.";
+NSDocumentsFolderUsageDescription = "Deadweight looks through your Documents folder for large files and unused project folders.";
+NSDownloadsFolderUsageDescription = "Deadweight looks through your Downloads folder for old downloads and large files.";

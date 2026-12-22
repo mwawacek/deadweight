@@ -1,0 +1,4 @@
+NSAppleEventsUsageDescription = "Deadweight bittet den Finder, den Papierkorb zu leeren, wenn du es verlangst.";
+NSDesktopFolderUsageDescription = "Deadweight durchsucht deinen Schreibtisch nach großen Dateien und ungenutzten Projektordnern.";
+NSDocumentsFolderUsageDescription = "Deadweight durchsucht deinen Dokumente-Ordner nach großen Dateien und ungenutzten Projektordnern.";
+NSDownloadsFolderUsageDescription = "Deadweight durchsucht deinen Downloads-Ordner nach alten Downloads und großen Dateien.";

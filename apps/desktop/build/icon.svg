@@ -1,0 +1,14 @@
+<!-- Source of icon.png; render it with "npm run icon". The square follows
+     Apple's icon grid: 824 of 1024 pixels, centred, with a transparent margin. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Deadweight</title>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#2447d6"/>
+  <g fill="none" stroke="#ffffff" stroke-width="84" stroke-linecap="round">
+    <!-- White at 28 % over the background, as a flat colour: sips ignores
+         stroke opacity. -->
+    <circle cx="512" cy="512" r="232" stroke="#617be1"/>
+    <!-- From 12 o'clock, 190 degrees clockwise. -->
+    <path d="M 512 280 A 232 232 0 1 1 471.71 740.48"/>
+  </g>
+  <circle cx="512" cy="512" r="66" fill="#ffffff"/>
+</svg>

@@ -1,7 +1,9 @@
 {
   "name": "@deadweight/desktop",
   "productName": "Deadweight",
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "macOS disk cleanup app",
+  "author": "mwawacek",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -11,20 +13,23 @@
     "test": "vitest run",
     "test:e2e": "install-electron && electron-vite build && playwright test",
     "build": "electron-vite build",
+    "screenshots": "install-electron && electron-vite build && node e2e/screenshots.ts",
+    "licenses": "node licenses.ts",
+    "dist": "install-electron && electron-vite build && npm run licenses && electron-builder --config electron-builder.config.js --mac --arm64 --publish never",
+    "icon": "sips -s format png build/icon.svg --out build/icon.png",
     "dev": "install-electron && electron-vite dev",
     "demo": "install-electron && DEADWEIGHT_DEMO=1 electron-vite preview"
   },
-  "dependencies": {
-    "@deadweight/core": "0.0.0"
-  },
   "devDependencies": {
+    "@deadweight/core": "1.0.0",
     "@fontsource/ibm-plex-mono": "^5.3.2",
     "@fontsource/ibm-plex-sans": "^5.3.1",
     "@playwright/test": "^1.66.1",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.4.0",
-    "electron": "^45.8.2",
+    "electron": "45.8.2",
+    "electron-builder": "^26.18.0",
     "electron-vite": "^6.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
