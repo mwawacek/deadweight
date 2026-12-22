@@ -1,0 +1,17 @@
+{
+  "name": "@deadweight/desktop",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@deadweight/core": "0.0.0"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2"
+  }
+}
