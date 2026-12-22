@@ -77,13 +77,18 @@ async function closeWindow(): Promise<number | null> {
 
 test("opens one window on the bundled page", async () => {
   expect(page.url()).toBe("app://bundle/index.html");
-  const size = await app.evaluate(({ BrowserWindow }) =>
-    BrowserWindow.getAllWindows().map((window) => ({
-      size: window.getSize(),
-      minimum: window.getMinimumSize(),
-    })),
+  const { windows, workArea } = await app.evaluate(
+    ({ BrowserWindow, screen }) => ({
+      windows: BrowserWindow.getAllWindows().map((window) => ({
+        size: window.getSize(),
+        minimum: window.getMinimumSize(),
+      })),
+      workArea: screen.getPrimaryDisplay().workAreaSize,
+    }),
   );
-  expect(size).toEqual([{ size: [980, 720], minimum: [640, 480] }]);
+  // macOS shrinks a window that is too high for the screen.
+  const height = Math.min(720, workArea.height);
+  expect(windows).toEqual([{ size: [980, height], minimum: [640, 480] }]);
 });
 
 test("gives the page the contract and nothing of Node", async () => {
