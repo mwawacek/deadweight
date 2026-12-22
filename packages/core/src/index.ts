@@ -6,3 +6,4 @@ export {
   type ScanEvent,
   type ScanItem,
 } from "./types.ts";
+export { type VerifyFailure, verifyItem } from "./verify.ts";
