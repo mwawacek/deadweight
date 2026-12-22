@@ -1,0 +1,7 @@
+export {
+  CATEGORY_IDS,
+  type CategoryId,
+  type CategoryResult,
+  type ScanEvent,
+  type ScanItem,
+} from "./types.ts";
